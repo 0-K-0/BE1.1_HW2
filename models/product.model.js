@@ -1,5 +1,5 @@
 const mongoose = require("mongoose");
-const ProductSchema = new mongooes.Schema(
+const ProductSchema = new mongoose.Schema(
   {
     title: { type: String, required: true },
     rating: { type: Number, required: true, default: 0 },
@@ -14,4 +14,4 @@ const ProductSchema = new mongooes.Schema(
   },
   { timestamps: true },
 );
-module.exports = mongooes.model("ProductCard", ProductSchema);
+module.exports = mongoose.model("ProductCard", ProductSchema);

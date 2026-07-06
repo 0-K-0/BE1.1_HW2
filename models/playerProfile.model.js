@@ -6,16 +6,15 @@ const PlayerProfileSchema = new mongoose.Schema(
     firstName: { type: String },
     lastName: { type: String },
     age: { type: Number },
-    gender: [{ type: String, enum: ["Male", "Female", "Other"] }],
+    gender: { type: String, enum: ["Male", "Female", "Other"] },
     country: { type: String },
     isActive: { type: Boolean },
     gamesPlayed: { type: Number },
-    lavel: [
-      {
-        type: String,
-        enum: ["Beginner", "Intermediate", "Advanced", "Expert"],
-      },
-    ],
+    level: {
+      type: String,
+      enum: ["Beginner", "Intermediate", "Advanced", "Expert"],
+    },
+
     prefrredGame: { type: String },
     createdAt: { type: Date },
     updatedAt: { type: Date },
